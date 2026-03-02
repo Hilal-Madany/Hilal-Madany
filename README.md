@@ -6,7 +6,7 @@ With **14+ years of industrial experience**, I bridge the gap between complex me
 ---
 
 ## 🏗️ Core Expertise
-* **Industrial Engineering:** Heavy Fabrication (IS 2062), HVAC, Chiller Plants, and Industrial Filtration.
+* **Industrial Engineering:** Heavy Fabrication (IS 2062), Railways, HVAC, Combustion,Lubrication Plants, and Industrial Filtration.
 * **Techno-Commercial Strategy:** Specialized in the "Accumen 10-Step Quotation Framework," FIDIC contract standards, and multi-sector tender management.
 * **Facility O&M:** Critical infrastructure maintenance including Medical Gas Pipeline Systems (MGPS).
 * **Digital Innovation:** Modernizing engineering through AI-driven predictive maintenance.
