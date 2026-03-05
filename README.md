@@ -1,35 +1,45 @@
-# 🛠️ Syed Hilaluddin Madany
-### Mechanical Engineer | Techno-Commercial Specialist | Founder of Accumen
+# Hi, I'm Syed Hilaluddin Madany 👋
+### Industrial & EPC Consultant | 14+ Years Experience | India & Gulf
 
-With **14+ years of industrial experience**, I bridge the gap between complex mechanical engineering and strategic business growth. As the Founder of **Accumen Techno Marketing Solution**, I specialize in transforming technical challenges into sustainable commercial successes.
-
----
-
-## 🏗️ Core Expertise
-* **Industrial Engineering:** Heavy Fabrication (IS 2062), Railways, HVAC, Combustion, Lubrication Plants, and Industrial Filtration.
-* **Techno-Commercial Strategy:** Specialized in the "Accumen 10-Step Quotation Framework," FIDIC contract standards, and multi-sector tender management.
-* **Facility O&M:** Critical infrastructure maintenance including Medical Gas Pipeline Systems (MGPS).
-* **Digital Innovation:** Modernizing engineering through AI-driven predictive maintenance.
+<p align="left">
+<img src="https://img.shields.io/badge/Experience-14%2B%20Years-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Focus-Asset%20Digitization-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Region-India%20%26%20Gulf-orange?style=for-the-badge" />
+</p>
 
 ---
 
-## 🤝 Social Mission: M.M.F. Trust
-I am committed to **"Social Engineering"**—uplifting the youth of Fatehpur, UP, through:
-* **Vocational Training:** Skill development in Mechanical, Computer, and MEP trades.
-* **Career Mentorship:** Strategic job guidance for aspiring technicians.
+## 🌀 About Me
+I specialize in **Mechanical O&M and EPC Project Management**. My current mission is the **Digitization of Industrial Assets**—converting decades of on-site "Rules of Thumb" and Engineering SOPs into functional, automated digital tools.
+
+- 🛠️ **Expertise:** Filtration Systems, Pressure Vessels, O&M Management.
+- 🐍 **Tech Stack:** Python for Engineering, Streamlit Web Apps, Git/GitHub.
+- 🌍 **Goal:** Reducing human error in industrial design through data-driven logic.
 
 ---
 
-## 📂 Featured Repositories
-* 📁 **[technical-ops](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/tree/main/technical-ops):** Engineering SOPs & Fabrication Checklists.
-* 📁 **[tender-commercial](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/tree/main/tender-commercial):** Quotation Protocols & Costing Logic.
-* 📁 **[mmf-trust-ngo](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/tree/main/mmf-trust-ngo):** Vocational Syllabuses & Career Guidance.
+## 🚀 Featured Digital Asset: Global Solutions Hub
+My primary project is a central vault for mechanical engineering logic and automation.
+
+### [🌀 Launch Live Filter Calculator](https://global-solutions-app.streamlit.app/)
+> **Project Goal:** A universal design engine for pleated elements. It validates filtration area, flux rates, and mechanical feasibility (Pleat Pitch) in real-time.
+
+
 
 ---
 
-## 📈 Connect With Me
-* **Website:** [Accumen Techno-Commercial](http://www.accumentechno.com)
-* **LinkedIn:** [Syed Hilaluddin Madany](https://www.linkedin.com/in/syed-hilal/)
-* **Newsletter:** [Engineering Concepts](https://www.linkedin.com/newsletters/engineering-concepts-6890010523396882432/)
+## 📈 My Roadmap
+- [x] Digitized 100x500mm Filter Asset logic.
+- [x] Deployed Universal Filter Web App.
+- [ ] **Next:** Integrate Pressure Drop ($\Delta P$) Calculation Module.
+- [ ] **Next:** Add AutoCAD API integration for automated drawing generation.
 
-> *"Engineering provides the solution; Techno-Commercialism ensures its sustainability."*
+---
+
+## 🤝 Connect with Me
+<p align="left">
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+*"Bridging the gap between heavy industry and digital innovation."*
